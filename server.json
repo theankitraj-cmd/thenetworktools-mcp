@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.thenetworktools/network-tools",
+  "title": "The Network Tools",
+  "description": "Read-only DNS, MX routing, SPF, DMARC, HTTP security headers, and ICANN RDAP diagnostics.",
+  "version": "1.0.0",
+  "websiteUrl": "https://thenetworktools.com/docs/mcp",
+  "repository": {
+    "url": "https://github.com/theankitraj-cmd/thenetworktools-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://thenetworktools.com/icon-192.png",
+      "mimeType": "image/png",
+      "sizes": ["192x192"]
+    },
+    {
+      "src": "https://thenetworktools.com/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://thenetworktools.com/mcp"
+    }
+  ]
+}

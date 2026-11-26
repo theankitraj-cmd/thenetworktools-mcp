@@ -1,0 +1,51 @@
+{
+  "name": "@thenetworktools/mcp",
+  "version": "1.0.0",
+  "description": "Official Model Context Protocol (MCP) server for The Network Tools (thenetworktools.com)",
+  "license": "MIT",
+  "author": "The Network Tools <support@thenetworktools.com>",
+  "homepage": "https://thenetworktools.com/docs/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/theankitraj-cmd/thenetworktools-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/theankitraj-cmd/thenetworktools-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "dns",
+    "ssl",
+    "tls",
+    "whois",
+    "rdap",
+    "dmarc",
+    "spf",
+    "security-headers",
+    "dnsbl",
+    "network-tools"
+  ],
+  "type": "module",
+  "bin": {
+    "thenetworktools-mcp": "./dist/index.js",
+    "tnt-mcp": "./dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "esbuild src/index.ts --bundle --platform=node --target=node20 --format=esm --banner:js='#!/usr/bin/env node' --outfile=dist/index.js --external:fsevents",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}
