@@ -39,6 +39,21 @@ claude mcp add --transport http the-network-tools https://thenetworktools.com/mc
 
 ---
 
+## Quick Local Stdio Setup (npm / npx)
+
+```json
+{
+  "mcpServers": {
+    "the-network-tools": {
+      "command": "npx",
+      "args": ["-y", "thenetworktools-mcp"]
+    }
+  }
+}
+```
+
+---
+
 ## Local Stdio Setup (From Source)
 
 Requirements: **Node.js 20+**

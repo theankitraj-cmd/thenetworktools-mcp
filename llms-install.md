@@ -21,7 +21,20 @@ Add the following entry to your MCP settings file (e.g., `cline_mcp_settings.jso
 - Endpoint URL: `https://thenetworktools.com/mcp`
 - Authentication: None required (read-only public diagnostics).
 
-## Option 2: Local Stdio Build (Full 12-Tool Suite)
+## Option 2: Local Stdio via npx (Zero Clone)
+
+```json
+{
+  "mcpServers": {
+    "the-network-tools": {
+      "command": "npx",
+      "args": ["-y", "thenetworktools-mcp"]
+    }
+  }
+}
+```
+
+## Option 3: Local Stdio Build (Full 12-Tool Suite)
 
 If the client uses local `stdio` transport (recommended when probing local network ports or all 12 tools):
 
